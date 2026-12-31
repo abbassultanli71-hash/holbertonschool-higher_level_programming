@@ -1,7 +1,8 @@
 #!/usr/bin/python3
 for num in range(0, 100):
-    first_digit = num // 10
-    second_digit = num % 10
-    if first_digit >= second_digit:
+    if (num // 10) >= (num % 10):
         continue
-    print("{:02d}".format(num), end=", ")
+    if num == 89:
+        print("{:02d}".format(num))
+    else:
+        print("{:02d}".format(num), end=", ")
