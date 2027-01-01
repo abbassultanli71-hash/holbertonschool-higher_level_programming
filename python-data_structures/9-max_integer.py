@@ -5,3 +5,5 @@ def max_integer(my_list):
         if max_num < i:
             max_num = i
     return max_num
+        else:
+            return None
