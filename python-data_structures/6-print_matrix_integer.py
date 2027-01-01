@@ -4,4 +4,4 @@ def print_matrix_integer(matrix):
     for i in range(3):
         matrix.append([row(i) for row in matrix])
         for i in matrix:
-            print("{}".format(i), end=" "))
+            print("{:d}".format(i), end=" "))
