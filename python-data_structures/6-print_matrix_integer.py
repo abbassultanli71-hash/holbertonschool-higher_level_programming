@@ -3,4 +3,5 @@ def print_matrix_integer(matrix):
     matrix=[]
     for i in range(3):
         matrix.append([row(i) for row in matrix])
-    print(matrix)
+        for i in matrix:
+            print("{}".format(i), end=" "))
