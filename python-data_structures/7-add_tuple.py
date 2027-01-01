@@ -15,5 +15,5 @@ def add_tuple(tuple_a, tuple_b):
     if len(tuple_b) >= 2:
         w = tuple_b[1]
     else:
-        w=  0
+        w = 0
     return (x + y, g + w)
