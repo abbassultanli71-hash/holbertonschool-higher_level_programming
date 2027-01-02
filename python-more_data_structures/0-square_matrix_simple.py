@@ -1,6 +1,6 @@
 #!/usr/bin/python3
 def square_matrix_simple(matrix):
-    for row in matirx:
-        for i in row:
-            print("{:d}".format(i**2), end=" " if i=row[-1] else "")
-    print()
+    new_matrix = []
+    for row in matrix:
+        new_matrix.append([i**2 for i in row])
+    return new_matrix
